@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Nakul G S’s computer science skills, projects, achievements, and contact details in a playful, mobile-friendly portfolio for recruiters and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
